@@ -42,6 +42,7 @@ section.content{padding-top:70px}.section-head{margin-bottom:23px}.section-title
 .panel-description{color:var(--muted);max-width:760px}
 .project-panel h4{margin:20px 0 8px;color:var(--navy);font-size:.9rem}
 .panel-columns{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+#project-crm .panel-columns{grid-template-columns:minmax(0,1fr)}
 .panel-columns>div{padding:15px;background:#f7fafc;border:1px solid #e7eef3;border-radius:10px}
 .panel-columns h4{margin:0 0 6px}
 .panel-columns p,.panel-columns li{color:var(--muted);font-size:.88rem}
@@ -85,10 +86,10 @@ section.content{padding-top:70px}.section-head{margin-bottom:23px}.section-title
     <aside class="project-sidebar" aria-label="Navegação dos projetos">
       <div class="sidebar-heading">MEUS PROJETOS</div>
       <button class="project-tab active" type="button" data-project="crm" aria-selected="true">
-        <span class="tab-number">01</span><span><strong>CRM Enemont</strong><small>Gestão empresarial</small></span>
+        <span class="tab-number">01</span><span><strong>ERP Enemont</strong><small>Gestão empresarial</small></span>
       </button>
       <button class="project-tab" type="button" data-project="rdo" aria-selected="false">
-        <span class="tab-number">02</span><span><strong>Sistema RDO</strong><small>Gestão de obras</small></span>
+        <span class="tab-number">02</span><span><strong>GIO — Gestão Integrada de Obra</strong><small>Evolução do processo de RDO</small></span>
       </button>
       <button class="project-tab" type="button" data-project="rh" aria-selected="false">
         <span class="tab-number">03</span><span><strong>Sistema de RH</strong><small>Recrutamento</small></span>
@@ -101,25 +102,33 @@ section.content{padding-top:70px}.section-head{margin-bottom:23px}.section-title
     <div class="project-display">
       <article class="project-panel active" id="project-crm">
         <div class="panel-topline"><span class="number">PROJETO 01 / 04</span><span class="status">Em desenvolvimento</span></div>
-        <h3>CRM Enemont</h3>
-        <p class="panel-subtitle">Sistema de gestão empresarial</p>
-        <p class="panel-description">Plataforma de gestão desenvolvida para centralizar informações, organizar processos internos e apoiar o acompanhamento das obras e das rotinas da empresa.</p>
+        <h3>ERP Enemont</h3>
+        <p class="panel-subtitle">Sistema ERP de gestão empresarial</p>
+        <p class="panel-description">ERP em desenvolvimento para centralizar informações, integrar processos internos e apoiar a gestão das obras e das rotinas da Enemont.</p>
         <div class="notice"><strong>Estado atual:</strong> já existe um fluxo funcional que começa no cadastro do gerente e segue para a abertura do ciclo de Gestão Integrada de Obra, incluindo o preenchimento dos dados de identificação da obra. As telas e os formulários apresentados mostram etapas que já podem ser utilizadas. Os demais botões e funcionalidades ainda estão em construção.</div>
         <div class="panel-columns">
-          <div><h4>Arquitetura</h4><p>Interface web (HTML, CSS e JavaScript) → Cloudflare Worker → API Node.js/Express → PostgreSQL.</p><p>As integrações e automações são realizadas pelo n8n. Ao clicar em “Abrir ciclo novo”, a aplicação aciona um webhook que encaminha a solicitação ao n8n; esse fluxo está em fase inicial de construção.</p></div>
+          <div><h4>Arquitetura</h4><p>Interface web (HTML, CSS e JavaScript) → Cloudflare Worker → API Node.js/Express → PostgreSQL.</p><p>As integrações e automações são realizadas pelo n8n. Ao clicar em “Abrir ciclo novo”, a aplicação aciona um webhook que encaminha a solicitação ao n8n. A integração está em construção e faz parte da incorporação dos processos ao ERP Enemont.</p></div>
         </div>
         <h4>Tecnologias</h4><div class="project-tech"><span>n8n</span><span>JavaScript</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>Cloudflare Workers</span><span>APIs REST</span></div>
         <h4 class="gallery-title">Capturas do sistema</h4>
-        <div class="gallery"><div><a href="crm-painel-geral.webp" target="_blank" rel="noopener"><img class="gallery-shot" src="crm-painel-geral.webp" alt="Captura do Painel Geral do CRM Enemont"></a><p class="gallery-caption">Painel Geral</p></div><div><a href="crm-cadastro-gerente.webp" target="_blank" rel="noopener"><img class="gallery-shot" src="crm-cadastro-gerente.webp" alt="Formulário de cadastro do gerente no CRM Enemont"></a><p class="gallery-caption">Cadastro do gerente</p></div><div><a href="crm-gestao-gerencia.webp" target="_blank" rel="noopener"><img class="gallery-shot" src="crm-gestao-gerencia.webp" alt="Painel Gestão da Gerência do CRM Enemont"></a><p class="gallery-caption">Gestão da Gerência — painel de acompanhamento das obras</p></div><div><a href="crm-guia-conduta.webp" target="_blank" rel="noopener"><img class="gallery-shot" src="crm-guia-conduta.webp" alt="Tela Guia de Conduta do CRM Enemont"></a><p class="gallery-caption">Guia de Conduta — categorias carregadas pela API</p></div></div>
+        <div class="gallery"><div><a href="crm-painel-geral.webp" target="_blank" rel="noopener"><img class="gallery-shot" src="crm-painel-geral.webp" alt="Captura do Painel Geral do ERP Enemont"></a><p class="gallery-caption">Painel Geral</p></div><div><a href="crm-cadastro-gerente.webp" target="_blank" rel="noopener"><img class="gallery-shot" src="crm-cadastro-gerente.webp" alt="Formulário de cadastro do gerente no ERP Enemont"></a><p class="gallery-caption">Cadastro do gerente</p></div><div><a href="crm-gestao-gerencia.webp" target="_blank" rel="noopener"><img class="gallery-shot" src="crm-gestao-gerencia.webp" alt="Painel Gestão da Gerência do ERP Enemont"></a><p class="gallery-caption">Gestão da Gerência — painel de acompanhamento das obras</p></div><div><a href="crm-guia-conduta.webp" target="_blank" rel="noopener"><img class="gallery-shot" src="crm-guia-conduta.webp" alt="Tela Guia de Conduta do ERP Enemont"></a><p class="gallery-caption">Guia de Conduta — categorias carregadas pela API</p></div></div>
       </article>
 
       <article class="project-panel" id="project-rdo" hidden>
-        <div class="panel-topline"><span class="number">PROJETO 02 / 04</span><span class="status status-neutral">Apresentação em preparação</span></div>
-        <h3>Sistema RDO</h3><p class="panel-subtitle">Gestão integrada de obras</p>
-        <p class="panel-description">Automatização do recebimento, validação e acompanhamento de relatórios diários de obras, com processamento e organização de dados.</p>
-        <div class="panel-columns"><div><h4>Objetivo</h4><p>Organizar o fluxo de recebimento e tratamento dos relatórios diários, reduzindo etapas manuais e facilitando o acompanhamento das informações.</p></div><div><h4>Componentes</h4><ul><li>Recebimento de relatórios.</li><li>Validação e processamento.</li><li>Organização dos dados em planilhas.</li></ul></div></div>
-        <h4>Tecnologias</h4><div class="project-tech"><span>n8n</span><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Docker</span><span>openpyxl</span><span>Excel</span><span>Gmail / IMAP</span></div>
-        <h4 class="gallery-title">Demonstração visual</h4><div class="gallery"><div class="gallery-slot">Adicionar captura real<br><strong>Fluxo de recebimento</strong></div><div class="gallery-slot">Adicionar captura real<br><strong>Planilha processada</strong></div></div>
+        <div class="panel-topline"><span class="number">PROJETO 02 / 04</span><span class="status status-neutral">Em migração para o ERP</span></div>
+        <h3>GIO — Gestão Integrada de Obra</h3>
+        <p class="panel-subtitle">Modernização do antigo processo de RDO</p>
+        <p class="panel-description">A Gestão Integrada de Obra é a evolução de um processo que anteriormente funcionava por meio de e-mails e formulários. O fluxo está sendo atualizado e incorporado ao ERP Enemont, reunindo etapas de abertura, acompanhamento, validação e comunicação das informações da obra.</p>
+        <div class="notice"><strong>Continuidade do projeto:</strong> este processo aparece em duas partes do portfólio porque não são dois sistemas independentes. A versão anterior utilizava e-mails e formulários; agora, o mesmo processo está sendo modernizado e integrado ao ERP Enemont.</div>
+        <div class="panel-columns">
+          <div><h4>Versão anterior</h4><p>Recebimento de informações por e-mail e formulários, com tratamento e organização dos dados por automações.</p></div>
+          <div><h4>Atualização para o ERP</h4><p>Incorporação gradual da GIO ao ERP Enemont, com fluxos integrados ao banco de dados e automações no n8n.</p></div>
+        </div>
+        <h4>Tecnologias</h4><div class="project-tech"><span>n8n</span><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Docker</span><span>openpyxl</span><span>Excel</span><span>Gmail / IMAP</span><span>APIs REST</span></div>
+        <h4 class="gallery-title">Fluxos de automação no n8n</h4>
+        <div class="gallery">
+          <div><a href="gio-fluxo-n8n-abertura.webp" target="_blank" rel="noopener"><img class="gallery-shot" src="gio-fluxo-n8n-abertura.webp" alt="Fluxo de abertura da GIO no n8n"></a><p class="gallery-caption">Abertura do ciclo da GIO — fluxo em construção</p></div>
+        </div>
       </article>
 
       <article class="project-panel" id="project-rh" hidden>
